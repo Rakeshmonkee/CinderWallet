@@ -1,0 +1,28 @@
+{
+  "name": "cinder-wallet-extension",
+  "version": "0.1.2",
+  "private": true,
+  "description": "Cinder: a disposable, self-custodial wallet for BTC, ETH, Base, SOL and LTC.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch",
+    "icons": "node scripts/make-icons.mjs",
+    "test": "node --test test/*.test.mjs"},
+  "dependencies": {
+    "@noble/ciphers": "^2.4.0",
+    "@noble/hashes": "^2.5.0",
+    "@scure/base": "^2.4.0",
+    "@scure/bip32": "^2.4.0",
+    "@scure/bip39": "^2.4.0",
+    "@scure/btc-signer": "^2.4.1",
+    "qrcode": "^1.5.4",
+    "viem": "^2.58.10"
+  },
+  "devDependencies": {
+    "@solana/web3.js": "^3.2.1",
+    "esbuild": "^0.28.2",
+    "jsdom": "^29.1.1",
+    "web-ext": "^8.10.0"
+  }
+}
