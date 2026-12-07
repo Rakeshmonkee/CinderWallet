@@ -63,15 +63,8 @@ npm run build
 
 Then load `dist` in `chrome://extensions` with Developer mode on, via **Load unpacked**.
 
-The build emits a single Chrome tree. There is no Firefox build.
-
-## Security model
+## Security
 
 - The recovery phrase is never written to disk. Vaults, the device key and the wallet list live in `chrome.storage.session`, which is memory only.
 - Closing the last browser window wipes every wallet. This is deliberate.
 - Only the fiat currency preference is saved.
-- The phrase is the only way back in. Anyone who has it owns the funds.
-
-## Licence
-
-See LICENSE in the repository root.
