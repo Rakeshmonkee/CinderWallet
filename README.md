@@ -1,4 +1,4 @@
-﻿﻿# Cinder Wallet
+# Cinder Wallet
 
 A quick, disposable crypto wallet for Chrome. Create or restore a wallet in seconds, use it, close the browser, and it is gone.
 
