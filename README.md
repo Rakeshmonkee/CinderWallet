@@ -2,7 +2,7 @@
 
 A quick, disposable crypto wallet for Chrome. Create or restore a wallet in seconds, use it, close the browser, and it is gone.
 
-![Popup](docs/screenshots/popup.png)
+![Cinder Wallet](docs/screenshots/popup.png)
 
 ## What it is
 
@@ -19,7 +19,7 @@ Cinder is built for one job: a wallet you can make in a moment and throw away.
 ## Screenshots
 
 ![First run](docs/screenshots/first-run.png)
-![Portfolio](docs/screenshots/portfolio.png)
+![Portfolio](docs/screenshots/popup.png)
 ![Side panel](docs/screenshots/side-panel.png)
 
 ## Requirements
